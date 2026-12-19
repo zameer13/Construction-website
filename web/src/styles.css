@@ -65,7 +65,7 @@ button { font: inherit; color: inherit; }
 .link--light { color: var(--bone); }
 
 .btn { position: relative; display: inline-flex; align-items: center; gap: 14px; height: 60px; padding: 0 10px 0 28px; border-radius: 999px; border: 0; cursor: pointer; overflow: hidden; isolation: isolate; text-decoration: none; font-weight: 600; font-size: 1rem; white-space: nowrap; transition: color .5s var(--ease); }
-.btn__fill { position: absolute; inset: 0; z-index: -1; border-radius: inherit; transform: translateY(101%); transition: transform .6s var(--ease); }
+.btn__fill { position: absolute; inset: 0; z-index: -1; border-radius: inherit; transform: translateY(155%); transition: transform .6s var(--ease); }
 .btn__fill::before { content: ""; position: absolute; left: -10%; right: -10%; top: -50%; height: 100%; border-radius: 50%; background: inherit; }
 .btn:hover .btn__fill { transform: translateY(0); }
 .btn__dot { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; transition: transform .6s var(--ease), background-color .5s, color .5s; }
