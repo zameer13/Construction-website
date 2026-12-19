@@ -9,7 +9,7 @@ export default function Credits() {
       <section className="section section--tight">
         <div className="wrap prose">
           <Reveal as="p">The photographs of houses, villas, interiors, cranes and building work come from <a className="link" href="https://unsplash.com">Unsplash</a>, under the <a className="link" href="https://unsplash.com/license">Unsplash License</a>.</Reveal>
-          <Reveal as="p" delay={0.1}>They are stand-ins: Varkaro Builders is a made-up company and did not build these homes.</Reveal>
+          <Reveal as="p" delay={0.1}>They are stand-ins: Asas Builders is a made-up company and did not build these homes.</Reveal>
           <Reveal as="p" delay={0.2}><a className="link" href="index.html">Back to the home page</a></Reveal>
         </div>
       </section>

@@ -10,9 +10,9 @@ const links = [
 ];
 
 export const Logo = ({ light }) => (
-  <a className={`logo${light ? ' logo--light' : ''}`} href="index.html" aria-label="Varkaro Builders, home">
+  <a className={`logo${light ? ' logo--light' : ''}`} href="index.html" aria-label="Asas Builders, home">
     <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" /><path d="M9 24V15a7 7 0 0 1 14 0v9" /></svg>
-    <span>Varkaro</span>
+    <span>Asas</span>
   </a>
 );
 
@@ -77,8 +77,8 @@ function Nav({ page }) {
 function Curtain() {
   const reduce = useReducedMotion();
   const [leaving, setLeaving] = useState(false);
-  const first = !sessionStorage.getItem('vk-seen');
-  useEffect(() => { sessionStorage.setItem('vk-seen', '1'); }, []);
+  const first = !sessionStorage.getItem('asas-seen');
+  useEffect(() => { sessionStorage.setItem('asas-seen', '1'); }, []);
   useEffect(() => {
     if (reduce) return;
     const onClick = (e) => {
@@ -100,7 +100,7 @@ function Curtain() {
     <>
       <motion.div className="curtain" aria-hidden="true" initial={{ y: '0%' }} animate={{ y: '-100%' }}
         transition={{ duration: first ? 1.1 : 0.8, ease: easeInOut, delay: first ? 0.55 : 0.05 }}>
-        {first && <motion.span initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, ease }}>Varkaro</motion.span>}
+        {first && <motion.span initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, ease }}>Asas</motion.span>}
       </motion.div>
       <AnimatePresence>
         {leaving && <motion.div className="curtain" aria-hidden="true" initial={{ y: '100%' }} animate={{ y: '0%' }} transition={{ duration: 0.6, ease: easeInOut }} />}
@@ -108,7 +108,7 @@ function Curtain() {
     </>
   );
 }
-export const introDelay = () => (sessionStorage.getItem('vk-seen') ? 0.55 : 1.2);
+export const introDelay = () => (sessionStorage.getItem('asas-seen') ? 0.55 : 1.2);
 
 function Progress() {
   const { scrollYProgress } = useScroll();
@@ -132,12 +132,12 @@ export function Closing() {
 }
 
 function Footer() {
-  const letters = 'Varkaro'.split('');
+  const letters = 'Asas'.split('');
   return (
     <footer className="footer">
       <div className="wrap">
         <div className="footer__grid">
-          <div className="footer__brand"><Logo light /><p>Turning visions into reality. Homes, apartments, villas and decor.</p></div>
+          <div className="footer__brand"><Logo light /><p>Asas is Arabic for foundation. Homes, apartments, villas and decor, built on one.</p></div>
           <div><h3>Pages</h3><ul>{links.map((l) => <li key={l.key}><a href={l.href}>{l.label}</a></li>)}</ul></div>
           <div><h3>Plans</h3><ul>
             <li><a href="pricing.html#plans">Silver Essence</a></li><li><a href="pricing.html#plans">Gold Horizon</a></li>
@@ -152,7 +152,7 @@ function Footer() {
           ))}
         </p>
         <div className="footer__legal">
-          <span>© 2026 Varkaro Builders. A concept site: Varkaro Builders is not a real company.</span>
+          <span>© 2026 Asas Builders. A concept site: Asas Builders is not a real company.</span>
           <a href="credits.html">Photographs via Unsplash</a>
         </div>
       </div>

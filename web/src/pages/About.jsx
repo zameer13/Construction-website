@@ -33,7 +33,7 @@ export default function About() {
       <section className="section story" aria-labelledby="story-h">
         <div className="wrap story__grid">
           <div className="story__sticky">
-            <Kicker>Welcome to Varkaro Builders</Kicker>
+            <Kicker>Welcome to Asas Builders</Kicker>
             <SplitText as="h2" className="display" lines={[[{ t: 'Your vision,' }], [{ t: 'our', em: true }, { t: 'craft', em: true }]]} />
           </div>
           <div className="story__body">

@@ -1,4 +1,4 @@
-// Content from the old A & A site, with every personal detail left out. Varkaro Builders is made up.
+// Content from the old A & A site, with every personal detail left out. Asas Builders is made up.
 const img = (name) => `./img/${name}.webp`;
 export { img };
 

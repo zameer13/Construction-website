@@ -40,7 +40,7 @@ export default function Contact() {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
     const body = `Name: ${f.get('name')}\nEmail: ${f.get('email')}\nBuild: ${build}\nPlan: ${plan}\n\n${f.get('message') || ''}`;
-    window.location.href = `mailto:hello@varkaro.example?subject=${encodeURIComponent(`New ${build.toLowerCase()} project`)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:hello@asas.example?subject=${encodeURIComponent(`New ${build.toLowerCase()} project`)}&body=${encodeURIComponent(body)}`;
     setSent(true);
   };
   return (

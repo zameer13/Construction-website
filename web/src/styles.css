@@ -1,4 +1,4 @@
-/* Varkaro Builders: a blueprint palette. Cool white and pale steel grounds,
+/* Asas Builders: a blueprint palette. Cool white and pale steel grounds,
    blueprint blue for emphasis, deep navy bands.
    Bricolage Grotesque for display, Geist for text. */
 
@@ -126,8 +126,6 @@ body:not([data-page="home"]) .nav { color: var(--ink); }
 .hero .em { color: var(--sky); }
 .hero__foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 28px 48px; flex-wrap: wrap; margin-top: clamp(18px, 2.4vw, 32px); }
 .hero__foot .lead { color: rgba(238, 241, 244,.86); }
-.hero__scroll { position: absolute; right: var(--gut); top: 50%; display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: .82rem; color: rgba(238, 241, 244,.75); writing-mode: vertical-rl; }
-.hero__scroll span { writing-mode: horizontal-tb; font-size: 1.1rem; }
 
 /* ---------- statement */
 .statement__text { font-family: var(--display); font-weight: 600; font-size: clamp(2rem, 4.4vw, 4.4rem); line-height: 1.08; letter-spacing: -.035em; margin: 0; max-width: 24ch; }
@@ -341,7 +339,6 @@ legend { padding: 0; margin-bottom: 12px; color: var(--muted); }
   .nav { top: 10px; width: calc(100% - 20px); padding-left: 16px; }
   .logo { font-size: 1.5rem; }
   .hero { min-height: 600px; }
-  .hero__scroll { display: none; }
   .hero__top span:last-child { display: none; }
   .hero__foot .btn-row { width: 100%; justify-content: space-between; }
   .row { grid-template-columns: 64px 1fr 44px; gap: 14px 16px; }

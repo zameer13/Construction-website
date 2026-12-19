@@ -22,7 +22,7 @@ function Hero() {
       </motion.div>
       <motion.div className="wrap hero__inner" style={{ y: textY, opacity: fade }}>
         <motion.div className="hero__top" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease, delay: d + 0.5 }}>
-          <Kicker light>Varkaro Builders</Kicker>
+          <Kicker light>Asas Builders</Kicker>
           <span>Homes · Apartments · Villas · Decor</span>
         </motion.div>
         <SplitText as="h1" className="display display--hero" onLoad delay={d + 0.15} step={0.08}
@@ -34,9 +34,6 @@ function Hero() {
             <a className="link link--light" href="about.html">Read more</a>
           </div>
         </motion.div>
-      </motion.div>
-      <motion.div className="hero__scroll" aria-hidden="true" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: d + 1.2 }}>
-        <motion.span animate={{ y: [0, 10, 0] }} transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}>↓</motion.span> Scroll
       </motion.div>
     </section>
   );
@@ -103,8 +100,8 @@ function Numbers() {
   return (
     <section className="section numbers" aria-labelledby="numbers-h">
       <div className="wrap">
-        <Kicker light>Varkaro in numbers</Kicker>
-        <h2 id="numbers-h" className="sr-only">Varkaro in numbers</h2>
+        <Kicker light>Asas in numbers</Kicker>
+        <h2 id="numbers-h" className="sr-only">Asas in numbers</h2>
         <div className="numbers__grid">
           {items.map((it, i) => (
             <Reveal className="number" key={it.label} delay={i * 0.1}>
